@@ -1,0 +1,532 @@
+[
+  {
+    "name": "Akurdi",
+    "lat": 18.6486417,
+    "lng": 73.7647081
+  },
+  {
+    "name": "Akurdi MIDC",
+    "lat": 18.6496112,
+    "lng": 73.7939832
+  },
+  {
+    "name": "Alandi",
+    "lat": 18.6772446,
+    "lng": 73.8981129
+  },
+  {
+    "name": "Alandi Devachi",
+    "lat": 18.6699921,
+    "lng": 73.8917073
+  },
+  {
+    "name": "Alandi Road",
+    "lat": 18.554582,
+    "lng": 73.8743538
+  },
+  {
+    "name": "Ambegaon",
+    "lat": 19.0316936,
+    "lng": 73.9500301
+  },
+  {
+    "name": "Aundh",
+    "lat": 18.5618834,
+    "lng": 73.8101957
+  },
+  {
+    "name": "Balaji Nagar",
+    "lat": 18.5623449,
+    "lng": 73.8043777
+  },
+  {
+    "name": "Balewadi",
+    "lat": 18.5820266,
+    "lng": 73.7689831
+  },
+  {
+    "name": "Baner",
+    "lat": 18.5642431,
+    "lng": 73.7768573
+  },
+  {
+    "name": "Baner Pashan Link Road",
+    "lat": 18.5500787,
+    "lng": 73.7914144
+  },
+  {
+    "name": "Bavdhan",
+    "lat": 18.5209541,
+    "lng": 73.7780873
+  },
+  {
+    "name": "Bhosari",
+    "lat": 18.6210093,
+    "lng": 73.8501298
+  },
+  {
+    "name": "Bhugaon",
+    "lat": 18.5000084,
+    "lng": 73.7501119
+  },
+  {
+    "name": "Bhukum",
+    "lat": 18.4945396,
+    "lng": 73.7214015
+  },
+  {
+    "name": "Bibwewadi",
+    "lat": 18.4507245,
+    "lng": 73.8681407
+  },
+  {
+    "name": "Boat Club Road",
+    "lat": 18.539366,
+    "lng": 73.8782661
+  },
+  {
+    "name": "Bopodi",
+    "lat": 18.5696675,
+    "lng": 73.8381109
+  },
+  {
+    "name": "Camp",
+    "lat": 18.5216239,
+    "lng": 73.8717527
+  },
+  {
+    "name": "Chandan Nagar",
+    "lat": 18.5570956,
+    "lng": 73.9280864
+  },
+  {
+    "name": "Charholi",
+    "lat": 18.6608321,
+    "lng": 73.8915924
+  },
+  {
+    "name": "Chikhali",
+    "lat": 18.6642449,
+    "lng": 73.8266835
+  },
+  {
+    "name": "Chinchwad",
+    "lat": 18.6403548,
+    "lng": 73.7917128
+  },
+  {
+    "name": "Dahanukar Colony",
+    "lat": 18.4955855,
+    "lng": 73.810863
+  },
+  {
+    "name": "Dapodi",
+    "lat": 18.5816816,
+    "lng": 73.8326689
+  },
+  {
+    "name": "Dehu Road",
+    "lat": 18.680047,
+    "lng": 73.7343306
+  },
+  {
+    "name": "Dhanori",
+    "lat": 18.5906707,
+    "lng": 73.8913189
+  },
+  {
+    "name": "Dhayari",
+    "lat": 18.4373984,
+    "lng": 73.8190432
+  },
+  {
+    "name": "Dhole Patil Road",
+    "lat": 18.534898,
+    "lng": 73.8767171
+  },
+  {
+    "name": "Erandwane",
+    "lat": 18.5087486,
+    "lng": 73.8318432
+  },
+  {
+    "name": "Fatima Nagar",
+    "lat": 18.5045098,
+    "lng": 73.902129
+  },
+  {
+    "name": "Fursungi",
+    "lat": 18.4726271,
+    "lng": 73.9791077
+  },
+  {
+    "name": "Ganesh Nagar",
+    "lat": 18.5927116,
+    "lng": 73.8625967
+  },
+  {
+    "name": "Ganj Peth",
+    "lat": 18.5076459,
+    "lng": 73.8667489
+  },
+  {
+    "name": "Ghorpadi",
+    "lat": 18.5268544,
+    "lng": 73.9000956
+  },
+  {
+    "name": "Hadapsar",
+    "lat": 18.5007741,
+    "lng": 73.9379146
+  },
+  {
+    "name": "Handewadi",
+    "lat": 18.4666006,
+    "lng": 73.9338507
+  },
+  {
+    "name": "Hinjewadi",
+    "lat": 18.5920497,
+    "lng": 73.7579029
+  },
+  {
+    "name": "Ideal Colony",
+    "lat": 18.5090654,
+    "lng": 73.8168618
+  },
+  {
+    "name": "Kalas",
+    "lat": 18.5815663,
+    "lng": 73.8726268
+  },
+  {
+    "name": "Kalewadi",
+    "lat": 18.6069696,
+    "lng": 73.7835393
+  },
+  {
+    "name": "Karve Nagar",
+    "lat": 18.4894205,
+    "lng": 73.821347
+  },
+  {
+    "name": "Karve Road",
+    "lat": 18.4998369,
+    "lng": 73.8136669
+  },
+  {
+    "name": "Kasarwadi",
+    "lat": 18.6080927,
+    "lng": 73.8208678
+  },
+  {
+    "name": "Kasba Peth",
+    "lat": 18.5219205,
+    "lng": 73.8582903
+  },
+  {
+    "name": "Katraj",
+    "lat": 18.4536792,
+    "lng": 73.8563196
+  },
+  {
+    "name": "Keshav Nagar",
+    "lat": 18.5322658,
+    "lng": 73.9383844
+  },
+  {
+    "name": "Khadki",
+    "lat": 18.5681753,
+    "lng": 73.8507787
+  },
+  {
+    "name": "Kharadi",
+    "lat": 18.5512763,
+    "lng": 73.9416575
+  },
+  {
+    "name": "Kondhwa",
+    "lat": 18.4779905,
+    "lng": 73.8940627
+  },
+  {
+    "name": "Koregaon Park",
+    "lat": 18.5366225,
+    "lng": 73.8932738
+  },
+  {
+    "name": "Lohegaon",
+    "lat": 18.5803749,
+    "lng": 73.9182265
+  },
+  {
+    "name": "Magarpatta",
+    "lat": 18.5111545,
+    "lng": 73.9273823
+  },
+  {
+    "name": "Mahalunge",
+    "lat": 19.0931323,
+    "lng": 73.7526518
+  },
+  {
+    "name": "Manchar",
+    "lat": 19.0033298,
+    "lng": 73.942711
+  },
+  {
+    "name": "Manjri",
+    "lat": 18.5058249,
+    "lng": 73.9623288
+  },
+  {
+    "name": "Market Yard",
+    "lat": 18.3366512,
+    "lng": 74.3814232
+  },
+  {
+    "name": "Model Colony",
+    "lat": 18.5314302,
+    "lng": 73.8374513
+  },
+  {
+    "name": "Moshi",
+    "lat": 18.6523154,
+    "lng": 73.8442032
+  },
+  {
+    "name": "Mukund Nagar",
+    "lat": 18.4952174,
+    "lng": 73.8662236
+  },
+  {
+    "name": "Mundhwa",
+    "lat": 18.5343218,
+    "lng": 73.9298264
+  },
+  {
+    "name": "NIBM",
+    "lat": 18.4626103,
+    "lng": 73.9157639
+  },
+  {
+    "name": "Nanded City",
+    "lat": 18.4599535,
+    "lng": 73.7855705
+  },
+  {
+    "name": "Narayan Peth",
+    "lat": 18.5155793,
+    "lng": 73.8510765
+  },
+  {
+    "name": "Narhe",
+    "lat": 18.1919971,
+    "lng": 73.8594505
+  },
+  {
+    "name": "Nigdi",
+    "lat": 18.6607674,
+    "lng": 73.7778262
+  },
+  {
+    "name": "Padmavati",
+    "lat": 18.2513508,
+    "lng": 73.6833709
+  },
+  {
+    "name": "Parvati",
+    "lat": 18.497561,
+    "lng": 73.8470954
+  },
+  {
+    "name": "Pashan",
+    "lat": 18.5386704,
+    "lng": 73.7952542
+  },
+  {
+    "name": "Paud Road",
+    "lat": 18.5082388,
+    "lng": 73.7894354
+  },
+  {
+    "name": "Phugewadi",
+    "lat": 18.5911268,
+    "lng": 73.8312017
+  },
+  {
+    "name": "Pimple Gurav",
+    "lat": 18.5874457,
+    "lng": 73.8213076
+  },
+  {
+    "name": "Pimple Jagtap",
+    "lat": 18.5715196,
+    "lng": 73.7940877
+  },
+  {
+    "name": "Pimple Nilakh",
+    "lat": 18.5696793,
+    "lng": 73.7940824
+  },
+  {
+    "name": "Pimple Saudagar",
+    "lat": 18.5981553,
+    "lng": 73.7977661
+  },
+  {
+    "name": "Pimpri",
+    "lat": 18.6231854,
+    "lng": 73.8019932
+  },
+  {
+    "name": "Pirangut",
+    "lat": 18.5112818,
+    "lng": 73.6790069
+  },
+  {
+    "name": "Prabhat Road",
+    "lat": 18.5119748,
+    "lng": 73.8316078
+  },
+  {
+    "name": "Punawale",
+    "lat": 18.6382904,
+    "lng": 73.7461948
+  },
+  {
+    "name": "Rahatani",
+    "lat": 18.6024826,
+    "lng": 73.7959899
+  },
+  {
+    "name": "Ranjangaon",
+    "lat": 18.7536353,
+    "lng": 74.2445791
+  },
+  {
+    "name": "Rasta Peth",
+    "lat": 18.5196867,
+    "lng": 73.8649373
+  },
+  {
+    "name": "Ravet",
+    "lat": 18.643269,
+    "lng": 73.7450557
+  },
+  {
+    "name": "Sadashiv Peth",
+    "lat": 18.5107764,
+    "lng": 73.8502149
+  },
+  {
+    "name": "Sahakar Nagar",
+    "lat": 18.4900796,
+    "lng": 73.8475301
+  },
+  {
+    "name": "Sangvi",
+    "lat": 18.6182187,
+    "lng": 74.1722827
+  },
+  {
+    "name": "Saswad Road",
+    "lat": 18.4986967,
+    "lng": 73.9405725
+  },
+  {
+    "name": "Shaniwar Peth",
+    "lat": 18.5192839,
+    "lng": 73.8524863
+  },
+  {
+    "name": "Shivajinagar",
+    "lat": 18.5325915,
+    "lng": 73.8513115
+  },
+  {
+    "name": "Sinhagad Road",
+    "lat": 18.5004596,
+    "lng": 73.8446078
+  },
+  {
+    "name": "Somwar Peth",
+    "lat": 18.5220747,
+    "lng": 73.8652393
+  },
+  {
+    "name": "Sus",
+    "lat": 18.5536672,
+    "lng": 73.752727
+  },
+  {
+    "name": "Swargate",
+    "lat": 18.5004949,
+    "lng": 73.8529037
+  },
+  {
+    "name": "Talegaon",
+    "lat": 18.7351057,
+    "lng": 73.6720899
+  },
+  {
+    "name": "Tathawade",
+    "lat": 18.6153997,
+    "lng": 73.7501907
+  },
+  {
+    "name": "Thergaon",
+    "lat": 18.609275,
+    "lng": 73.7729374
+  },
+  {
+    "name": "Tilak Road",
+    "lat": 18.509597,
+    "lng": 73.8474427
+  },
+  {
+    "name": "Undri",
+    "lat": 18.4516318,
+    "lng": 73.8927348
+  },
+  {
+    "name": "Viman Nagar",
+    "lat": 18.5703877,
+    "lng": 73.9133336
+  },
+  {
+    "name": "Vishrantwadi",
+    "lat": 18.57263,
+    "lng": 73.87825
+  },
+  {
+    "name": "Wadgaon Sheri",
+    "lat": 18.5436274,
+    "lng": 73.9240845
+  },
+  {
+    "name": "Wagholi",
+    "lat": 18.5806299,
+    "lng": 73.9833099
+  },
+  {
+    "name": "Wakad",
+    "lat": 18.6022495,
+    "lng": 73.7644454
+  },
+  {
+    "name": "Walhekarwadi",
+    "lat": 18.6300771,
+    "lng": 73.7748902
+  },
+  {
+    "name": "Wanowrie",
+    "lat": 18.4883683,
+    "lng": 73.8986672
+  },
+  {
+    "name": "Yerwada",
+    "lat": 18.5453173,
+    "lng": 73.8866882
+  }
+]
